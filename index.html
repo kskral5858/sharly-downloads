@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHARLY GAME TRANSLATE — Gerçek Zamanlı Oyun Çeviri Yazılımı</title>
+  <meta name="description" content="Windows 10 ve Windows 11 için gerçek zamanlı oyun çeviri yazılımı. Çevrimdışı OCR, tıklama engellemeyen şeffaf overlay, Türkçe sesli okuma ve akıllı görev takibi.">
+  <link rel="icon" href="sharly-logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="sharly-logo.png" alt="SHARLY GAME TRANSLATE" class="nav-logo">
+        <div>
+          <span class="brand-name">SHARLY</span>
+          <span class="brand-sub">GAME TRANSLATE</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Özellikler</a>
+        <a href="#pricing">Fiyatlandırma</a>
+        <a href="#how">Nasıl Çalışır?</a>
+        <a href="#faq">SSS</a>
+        <a href="#download" class="btn btn-primary btn-sm">İndir</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-content">
+        <span class="pill">v1.0.0 Kararlı Sürüm • Windows 10 &amp; 11</span>
+        <h1>Oyunlardaki Dil Engelini <span class="gradient-text">Anında</span> Kaldırın</h1>
+        <p class="hero-desc">
+          Gerçek zamanlı ekran yakalama, çevrimdışı OCR, tıklama engellemeyen şeffaf Türkçe overlay ve yerleşik sesli okuma.
+          Oyun dosyalarınıza dokunmadan, performansınızı düşürmeden oynayın.
+        </p>
+        <div class="hero-actions" id="download">
+          <a id="downloadBtn" href="#" class="btn btn-primary btn-lg">⬇ SHARLY v1.0.0 İndir (16.67 MB)</a>
+          <a href="#pricing" class="btn btn-secondary btn-lg">Paketleri İncele</a>
+        </div>
+        <div class="verify-box">
+          <div>
+            <span class="verify-label">SHA-256 Güvenlik Özeti:</span>
+            <code id="shaValue">A359AC7E6BF4104C30469345E6D2EF4DD4C77EF6AFC61AF82065456B14280BF8</code>
+          </div>
+          <button id="copyShaBtn" class="btn btn-secondary btn-sm">Kopyala</button>
+        </div>
+        <p class="hero-note">
+          Ücretsiz 7 günlük deneme dahildir • Dosya: <code>SharlyGameTranslate_Setup_v1.0.0.exe</code> • Geliştirici: <strong>Savaş</strong>
+        </p>
+      </div>
+      <div class="hero-visual">
+        <div class="mock-card">
+          <img src="sharly-logo.png" alt="SHARLY Logo" class="hero-logo">
+          <div class="mock-badge">● Canlı Çeviri Aktif • EN → TR</div>
+          <div class="mock-overlay">
+            <div class="mock-src">New Quest: Speak to the Blacksmith in the village square.</div>
+            <div class="mock-tr">Yeni Görev: Köy meydanındaki Demirci ile konuş.</div>
+          </div>
+          <div class="mock-stats">
+            <span>OCR: Çevrimdışı</span>
+            <span>Overlay: Tıklama Geçirgen</span>
+            <span>Ses: Microsoft Tolga</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section container">
+      <h2 class="section-title">Neden <span class="gradient-text">SHARLY GAME TRANSLATE</span>?</h2>
+      <p class="section-sub">Oyuncular için sıfırdan tasarlanan modern, hızlı ve güvenli masaüstü mimari.</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">🎯</div>
+          <h3>Şeffaf Click-Through Overlay</h3>
+          <p>Orijinal yazıyı kapatmaz, fare tıklamalarını ve oyun kontrollerini engellemez. Yalnızca Türkçe veya Çift Dil modunda çalışır.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Çevrimdışı OCR (6 Dil Hazır)</h3>
+          <p>İngilizce, Almanca, Fransızca, İspanyolca, Rusça ve Türkçe OCR dil paketleri kurulum içinde çevrimdışı gelir. Yeni diller indirilebilir.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">💬</div>
+          <h3>Ücretsiz &amp; Yerel Çeviri</h3>
+          <p>Ücretli yapay zekâ API anahtarı zorunlu değildir. Akıllı önbellek sayesinde aynı metin tekrar tekrar çevrilmez.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔊</div>
+          <h3>Türkçe Sesli Okuma</h3>
+          <p>Windows'un yerleşik çevrimdışı Türkçe sesiyle diyalogları ve görevleri sesli dinleyin. Hız ve ses seviyesi ayarlanabilir.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📚</div>
+          <h3>Görev Takibi &amp; Oyun Sözlüğü</h3>
+          <p>Aktif görevleri otomatik yakalar, silah/eşya/karakter isimlerini korur ve her oyunda tutarlı Türkçe karşılık üretir.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>Güvenli &amp; Yerel İşleme</h3>
+          <p>Oyun dosyalarını değiştirmez, bellek enjeksiyonu yapmaz. Ekran görüntüleri izniniz olmadan hiçbir sunucuya gönderilmez.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section container">
+      <h2 class="section-title">Şeffaf Fiyatlandırma</h2>
+      <p class="section-sub">7 günlük ücretsiz denemeyle hemen test edin. Satın alma işlemleri uygulama içi özel Sohbet Kanalından yürütülür.</p>
+      <div class="grid-4">
+        <div class="price-card">
+          <div class="price-name">Ücretsiz Deneme</div>
+          <div class="price-val">0 TL</div>
+          <div class="price-dur">7 Gün • 1 Bilgisayar</div>
+          <ul>
+            <li>✓ Tüm temel çeviri özellikleri</li>
+            <li>✓ Çevrimdışı OCR &amp; Seslendirme</li>
+            <li>✓ Cihaz başına tek seferlik</li>
+          </ul>
+          <a href="#download" class="btn btn-secondary full">Hemen Dene</a>
+        </div>
+        <div class="price-card">
+          <div class="price-name">Aylık Premium</div>
+          <div class="price-val">75 TL</div>
+          <div class="price-dur">30 Gün • 1 Bilgisayar</div>
+          <ul>
+            <li>✓ Sınırsız canlı çeviri</li>
+            <li>✓ Oyun profilleri &amp; sözlük</li>
+            <li>✓ Aktivasyon anından itibaren 30 gün</li>
+          </ul>
+          <a href="#how" class="btn btn-secondary full">Nasıl Alınır?</a>
+        </div>
+        <div class="price-card featured">
+          <div class="featured-tag">Popüler</div>
+          <div class="price-name">Yıllık Premium</div>
+          <div class="price-val">2.000 TL</div>
+          <div class="price-dur">365 Gün • 2 Bilgisayar</div>
+          <ul>
+            <li>✓ 2 bilgisayarda kullanım</li>
+            <li>✓ Öncelikli destek</li>
+            <li>✓ Aktivasyon anından itibaren 365 gün</li>
+          </ul>
+          <a href="#how" class="btn btn-primary full">Nasıl Alınır?</a>
+        </div>
+        <div class="price-card">
+          <div class="price-name">Ömür Boyu Premium</div>
+          <div class="price-val">8.000 TL</div>
+          <div class="price-dur">Süresiz • 1 Bilgisayar</div>
+          <ul>
+            <li>✓ Tek seferlik ödeme</li>
+            <li>✓ Tüm gelecek güncellemeler</li>
+            <li>✓ Kalıcı lisans güvenliği</li>
+          </ul>
+          <a href="#how" class="btn btn-secondary full">Nasıl Alınır?</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="section container">
+      <h2 class="section-title">Nasıl Çalışır?</h2>
+      <div class="grid-4">
+        <div class="card step-card"><span class="step-num">1</span><h3>İndir ve Kur</h3><p>Kurulum dosyasını çalıştırın; masaüstü kısayolu otomatik oluşturulur.</p></div>
+        <div class="card step-card"><span class="step-num">2</span><h3>Hesap Aç veya Dene</h3><p>7 günlük denemeyi başlatın ya da uygulama içinden hesabınızı oluşturun.</p></div>
+        <div class="card step-card"><span class="step-num">3</span><h3>Sipariş &amp; Sohbet</h3><p>Premium paketinizi seçin; yetkili ekip uygulama içi Sohbet Kanalından sizinle ilgilenir.</p></div>
+        <div class="card step-card"><span class="step-num">4</span><h3>Oyna &amp; Çevir</h3><p>F4 ile alan seçin, F2 ile çeviriyi başlatın. F3 overlay'i gizler/gösterir.</p></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section container">
+      <h2 class="section-title">Sıkça Sorulan Sorular</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Windows 10 ve Windows 11'de çalışıyor mu?</summary><p>Evet, 64-bit Windows 10 ve Windows 11 desteklenir. Hedef bilgisayarda .NET 8 Desktop Runtime bulunması yeterlidir.</p></details>
+        <details class="faq-item"><summary>İnternet olmadan çalışır mı?</summary><p>Evet. OCR, Türkçe sesli okuma, çeviri önbelleği ve yerleşik oyun sözlüğü tamamen çevrimdışı çalışır. Lisans bir kez etkinleştirildikten sonra çevrimdışı kullanıma devam edebilirsiniz.</p></details>
+        <details class="faq-item"><summary>Anti-cheat veya oyun dosyalarına müdahale eder mi?</summary><p>Hayır. Uygulama oyun dosyalarını değiştirmez ve bellek enjeksiyonu yapmaz; yalnızca ekran görüntüsü analizi ve şeffaf pencere katmanı kullanır.</p></details>
+        <details class="faq-item"><summary>Hangi ekran modunda overlay en iyi çalışır?</summary><p>Kenarlıksız Tam Ekran (Borderless Windowed) veya Pencere Modu önerilir. Özel Tam Ekran (Exclusive Fullscreen) modunda uygulama kullanıcıya uyarı gösterir.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>SHARLY GAME TRANSLATE</strong> — v1.0.0</div>
+      <div>Geliştirici ve Yapımcı: <strong>Savaş</strong> • © 2026</div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast hidden">SHA-256 panoya kopyalandı!</div>
+
+  <script>
+    // === İNDİRME LİNKİNİ BURAYA YAPIŞTIRIN ===
+    // Resmi GitHub Releases dogrudan indirme baglantisi (7/24 acik, kaynak kod icermez):
+    const DOWNLOAD_URL = "https://github.com/kskral5858/sharly-downloads/releases/download/v1.0.0/SharlyGameTranslate_Setup_v1.0.0.exe";
+
+    const dlBtn = document.getElementById('downloadBtn');
+    dlBtn.href = DOWNLOAD_URL;
+
+    document.getElementById('copyShaBtn').addEventListener('click', () => {
+      navigator.clipboard.writeText(document.getElementById('shaValue').textContent.trim());
+      const t = document.getElementById('toast');
+      t.classList.remove('hidden');
+      setTimeout(() => t.classList.add('hidden'), 2600);
+    });
+  </script>
+</body>
+</html>
