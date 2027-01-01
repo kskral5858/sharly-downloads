@@ -1,0 +1,9 @@
+{
+    "version":  "1.0.0",
+    "downloadUrl":  "https://github.com/kskral5858/sharly-downloads/releases/download/v1.0.0/SharlyGameTranslate_Setup_v1.0.0.exe",
+    "sha256":  "560CD3C0ADFA01F89C144ADE74E27F3C96172934B3C050775763191EA7441065",
+    "serverUrl":  "https://kai-exchanges-regulation-whats.trycloudflare.com",
+    "releaseNotes":  "Uygulama içi tek tıkla otomatik güncelleyici ve otomatik sunucu adresi senkronizasyonu eklendi.",
+    "isMandatory":  false,
+    "updatedAtUtc":  "2027-01-01T09:14:51.6630551Z"
+}
